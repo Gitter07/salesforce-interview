@@ -8,3 +8,5 @@
 **/*.tsbuildinfo
 **/eslint.config.mjs
 node_modules/
+**/jsconfig.json
+**/.eslintrc.json
